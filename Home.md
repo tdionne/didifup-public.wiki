@@ -37,4 +37,6 @@ Welcome to Didifup!  Didifup is a place to anonymously answer the question: Did 
   + You can follow users by clicking the 'follow' button on the user card.  You can get to a user card by clicking on the name in a scenario or comment, or by browsing users.  Once you follow a user, their scenarios will show up in your feed.
 + Notifications
   + You will be notified via email when a) a followed user creates a new scenario, b) a user rates or comments on your scenarios, c) a user likes your comment.
++ Issues
+  + If you encounter a bug, please search the [Issue](https://github.com/tdionne/didifup-public/issues) database.  If you cannot find a similar issue logged, please log a new one.
 
