@@ -8,6 +8,8 @@ Welcome to Didifup!  Didifup is a place to anonymously answer the question: Did 
   + SSO
      + Facebook
         + You can use Facebook to sign in.  If you are a new user, you will need to provide some additional information after you are authenticated.  You need to provide an anonymous login name, and some demographics information, used only for metrics.
+  + When you sign up, you will be asked for some personal information.   This information is never displayed to other users, and is only used when computing the rating for a scenario.
+  + If you would like to use a gravatar icon for your user, click the 'User Gravatar' check box.  Remember, you are supposed to be anonymous in the system, so avoid using a gravatar that has a real/current picture of yourself.
 + Logging In
   + Regular User/Email
      + After you register, you can sign in using your email and password.
