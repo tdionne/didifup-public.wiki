@@ -27,6 +27,7 @@ Welcome to Didifup!  Didifup is a place to anonymously answer the question: Did 
      + To create a scenario, simply click on the orange plus sign in the bottom right of the window.  Enter the title and description, and the type (did I or did U F Up).  Sometimes you'll want to know if another person F'd up, and when that's the case, choose the did U F Up check box.  Click the Submit button, and your scenario is ready to be rated!
 + Rating a scenario
   + To rate a scenario, simply click or tap on the appropriate rater image.  The far left happy face is for "Totally Fine", and the far right exasperated face is for "Totally F'd Up".
+  + Every scenario displays the average rating using a gauge.  The gauge is clickable, and if you click on it, you can see a more detailed view of the ratings, collated by age, gender, and region.
 + Commenting on a scenario
   + You can make a short comment on a scenario.  Comments are limited to 128 characters.
 + Liking a comment
