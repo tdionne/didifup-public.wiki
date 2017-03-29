@@ -31,7 +31,7 @@ Welcome to Didifup!  Didifup is a place to anonymously answer the question: Did 
   + To rate a scenario, simply click or tap on the appropriate rater image.  The far left happy face is for "Totally Fine", and the far right exasperated face is for "Totally F'd Up".
   + Every scenario displays the average rating using a gauge.  The gauge is clickable, and if you click on it, you can see a more detailed view of the ratings, collated by age, gender, and region.
 + Commenting on a scenario
-  + You can make a short comment on a scenario.  Comments are limited in size.  For new users, they maximum length is 128 characters.  The maximum length increases with your Karma points.  For example, Level 4 increases the maximum to 192 characters.
+  + You can make a short comment on a scenario.  Comments are limited in size.  For new users, the maximum length is 128 characters.  The maximum length increases with your Karma Level.  For example, Level 4 increases the maximum to 192 characters.
 + Liking a comment
   + You can like a comment by clicking on the Like link below it.
 + Karma
