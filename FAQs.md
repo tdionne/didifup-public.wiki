@@ -1,6 +1,6 @@
 # What is Didifup?
  + Didifup is a new social media site that aims to help users answer the question "Did I or U F Up?".  Given a truthful story or scenario, other users will be given the opportunity to weigh in and cast a rating from "Totally Fine" to "Totally F'd Up".
-# Do I have to create an account to user Didifup?
+# Do I have to create an account to use Didifup?
  + Yes, in order to read and create scenarios, you must register for an account.  Registration is free.
 # Should my account be anonymous?
  + Yes!  Please keep your user account anonymous, choosing an anonymous login name, and using a Gravatar that does not personally identify you.
